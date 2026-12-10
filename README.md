@@ -178,18 +178,6 @@ public sealed class Profile
 
 ---
 
-## ⬡ System Capabilities Matrix
-
-| Domínio | Especialidades & Protocolos |
-| :--- | :--- |
-| **APIs & Integração** | REST, GraphQL, SOAP, WebSockets, Webhooks, LINQ, Workers & Async Services |
-| **Confiabilidade & Eventos** | Event-Driven Architecture, Pub/Sub, Outbox Pattern, Idempotency, Retry, DLQ, Reprocessamento & Alta Disponibilidade |
-| **Arquitetura & Design** | Clean Architecture, Arquitetura Hexagonal, DDD, CQRS, SOLID, Design Patterns, Modular Monolith & Legacy Modernization |
-| **Dados & Observabilidade** | Modelagem de dados, Query Optimization, Integridade/Rastreabilidade, Logs estruturados, Métricas & Tracing |
-| **Fiscal & Compliance** | SAP B1 (DI API, UI API, SAPbouiCOM), NF-e, NFS-e, CT-e, MDF-e, DF-e, GNRE, SEFAZ & Reforma Tributária |
-| **AI-First Engineering** | Agentes de IA, LLMs, Model Context Protocol (MCP) & integração de agentes com ferramentas e APIs |
-
----
 
 <p align="center">
   <sub><code>// Systems are built to scale. Engineers are built to think beyond scale.</code></sub>
